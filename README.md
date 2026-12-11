@@ -24,10 +24,10 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 </br>
 
 ## 🖥️ Device Recommendations
-- Mac with **Apple Silicon** Chip ([M1](https://en.wikipedia.org/wiki/Apple_M1) or newer) because of it's secure [ARM architecture](https://en.wikipedia.org/wiki/ARM_architecture_family).
+- Mac with **Apple Silicon** Chip ([M1](https://en.wikipedia.org/wiki/Apple_M1) or newer) because of it's secure [ARM architecture](https://en.wikipedia.org/wiki/ARM_architecture_family) and features like [Activation Lock](https://support.apple.com/102541), [*Secure Enclave Processor*](https://support.apple.com/guide/security/sec59b0b31ff/web) (SEP) with [sepOS](https://support.apple.com/guide/security/aside/secc3e4f7a43/1/web/1), [*Kernel Integrity Protection*](https://support.apple.com/guide/security/secb7ea06b49/web) (KIP) for kernel code, improved implementation of [*ARM's Pointer Authentication Codes*](https://developer.apple.com/documentation/security/preparing_your_app_to_work_with_pointer_authentication) (PAC) - ensuring backward and forward-edge protection.
 - Newer **chips**, starting with M2 have better [security features](https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf) like [Secure Page Table Monitor (SPTM) & Trusted Execution Monitor (TXM)](https://support.apple.com/guide/security/sec8b776536b/1/web/1#secd022396fb).
 - M4 adds the [Secure Exclave](https://discussions.apple.com/thread/255753688).
-- M5 significantly enhances security even further with EMTE / FEAT_MTE4 [(Enhanced) Memory Integrity Enforcement](https://support.apple.com/guide/security/sec8b776536b/1/web/1#sece53178c8f).
+- M5 (and also A19 chip) significantly enhances security even further with EMTE / FEAT_MTE4 [(Enhanced) Memory Integrity Enforcement](https://support.apple.com/guide/security/sec8b776536b/1/web/1#sece53178c8f).
 - M6 adds [CPA2](https://blakecrosley.com/blog/arm64e-x1-checked-pointer-arithmetic) - for stronger MIE (Memory Integrity Enforcement) protection
 - Older devices (with T2 or T1 chips) are **no longer recommended** because they are vulnerable to [checkm8](https://en.wikipedia.org/wiki/Apple_T2#Security_vulnerabilities), Passware Kit Forensic T2 Add-on, and lack [some hardware security features](https://support.apple.com/guide/security/sec87716a080/1/web/1).
 
@@ -35,7 +35,8 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 
 ## 🛠️ Preparation
 - create/ use an iCloud.com email address for your **Apple-ID** at first start.
-- Check for **updates** and enable [automatic updates](https://support.apple.com/guide/mac-help/get-macos-updates-mchlpx1065/mac) for all options.
+- Enable [*Find My*](https://support.apple.com/guide/findmy-mac/fmm53101237/mac) - also known as [Activation Lock](https://support.apple.com/102541).
+- Check for updates and **enable** [automatic updates](https://support.apple.com/guide/mac-help/get-macos-updates-mchlpx1065/mac) for all options.
 - Keep a **record** of the settings you modify.
 
 </br>
@@ -44,7 +45,7 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 - [Enable](https://support.apple.com/guide/mac-help/mh11785/mac)  **FileVault** (Full Disk Encryption) and backup the recovery key. You can [check](https://discussions.apple.com/thread/254809188?answerId=260077837022&sortBy=rank#260077837022) for an recovery key and [verify](https://discussions.apple.com/thread/254289127?answerId=258038445022&sortBy=rank#258038445022) if your saved key is valid.
   - (Encrypted) [disk images](https://support.apple.com/guide/disk-utility/dskutl11888/mac#dsku7bb3d28c) can be created for **sensitive files**. The integrity of these images can be [verified](https://support.apple.com/guide/disk-utility/dskutl15186/22.6/mac/) with [checksums](https://support.apple.com/guide/disk-utility/dskutl1019/22.6/mac). 
   - Also [encrypt](https://support.apple.com/guide/mac-help/mh40593/) external media.
-- Set **Gatekeeper** to "App Store and identified developers".
+- Set **Gatekeeper** to "App Store" for maximum security.
 - Require a **password immediately** after sleep or screen saver begins.
 - Enable [Two-factor authentication](https://support.apple.com/102660) for your Apple-ID and use **FIDO** [security keys](https://support.apple.com/HT213154) for it.
 - Enable [Advanced Data Protection](https://support.apple.com/HT202303#advanced) for **iCloud**.
@@ -68,7 +69,9 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 - Enable [Mail Privacy Protection](https://support.apple.com/guide/mail/mlhl03be2866/mac) for emails.
 - (iCloud+ needed) [Enable](https://support.apple.com/102602) **Private Relay**.
   -  Alternatives are: [Quad9](https://www.quad9.net) and [Cloudflare](https://developers.cloudflare.com/1.1.1.1/setup/ios/). Quad9 provides an [easy solution](https://docs.quad9.net/Setup_Guides/MacOS/Big_Sur_and_later_%28Encrypted%29/) with Apple signed profiles. [AdGuard](https://adguard-dns.io) and [NextDNS](https://nextdns.io/) are also options, but some users report problems like **false positive** filtering and **stability/performance** issues.
-  - *Only [Private Relay](https://www.apple.com/privacy/docs/iCloud_Private_Relay_Overview_Dec2021.PDF) **supports** [Oblivious DNS over HTTPS](https://en.wikipedia.org/wiki/DNS_over_HTTPS#Oblivious_DNS_over_HTTPS) (ODoH)*
+  - *Only [Private Relay](https://www.apple.com/privacy/docs/iCloud_Private_Relay_Overview_Dec2021.PDF) **supports** [Oblivious DNS over HTTPS](https://en.wikipedia.org/wiki/DNS_over_HTTPS#Oblivious_DNS_over_HTTPS) (ODoH)*.
+- Enable [*private Wi-Fi addresses*](https://support.apple.com/102509).
+- Disable [AirDrop](https://support.apple.com/guide/mac-help/mh35868/mac) and [AirPlay](https://support.apple.com/guide/mac-help/mchld7e543a0/mac) in public WiFi networks.
 
 </br>
 
@@ -79,6 +82,8 @@ Ideal for users who value **privacy**, **security**, and **performance**.
   - [Clear](https://support.apple.com/guide/safari/sfri11471/mac) history and **website Data** to get a fresh start, now with tracking protection.
   - Instead of using insecure, privacy-unfriendly (adblocker) browser **extensions**, use the [Reader](https://support.apple.com/guide/safari/sfri32632/mac) mode.
   - [Hide](https://support.apple.com/guide/safari/sfri35610/mac) **IP address** from trackers / *and Websites (if PrivateRelay is activated)*
+  - Use [Private Browser Window](https://support.apple.com/guide/safari/ibrw1069/mac) for locked isolated and [ephemeral](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/ephemeral) session.
+  - (optional) Disable Safari & search engine [suggestions](https://support.apple.com/guide/safari/sfria1042d31/mac)
 
 - Safari **hardening**:
   - [Enable](https://support.apple.com/guide/safari/ibrw1074/mac/) protection against **fraudulent** websites
@@ -88,10 +93,11 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 
 ## 🧰 Software
 - Install only from the Apple **App Store** as there is [a mandatory sandbox for all App Store apps](https://developer.apple.com/documentation/security/app_sandbox). 
-  -  If not possible, at least [Electron-based](https://www.electronjs.org/apps) **programs** [should](https://wojciechregula.blog/post/abusing-electron-apps-to-bypass-macos-security-controls/) [_be_](https://medium.com/@metnew/why-electron-apps-cant-store-your-secrets-confidentially-inspect-option-a49950d6d51f) [avoided](https://blog.xpnsec.com/macos-injection-via-third-party-frameworks/) - even in [2024](https://wojciechregula.blog/post/electroniz3r/). 
+  -  If not possible, at least [Electron-based](https://www.electronjs.org/apps) **programs** [should](https://wojciechregula.blog/post/abusing-electron-apps-to-bypass-macos-security-controls/) [_be_](https://medium.com/@metnew/why-electron-apps-cant-store-your-secrets-confidentially-inspect-option-a49950d6d51f) [avoided](https://blog.xpnsec.com/macos-injection-via-third-party-frameworks/) [as much as possible](https://wojciechregula.blog/post/electroniz3r/). 
 - [Avoid](https://sector7.computest.nl/post/2024-04-bringing-process-injection-into-view-exploiting-all-macos-apps-using-nib-files/) using **Homebrew** and remove [unmaintained](https://blog.kandji.io/twitch-privileged-helper) programs.
 - Avoid [Kernel extensions](https://support.apple.com/guide/deployment/depa5fb8376f/1/web/1.0) (Catalina and earlier), [System extensions](https://support.apple.com/HT210999) (Big Sur and later) **and** [Rosetta](https://support.apple.com/guide/security/secebb113be1/web).
 - Also VM software like Parallels **aren't perfect** in [2024](https://khronokernel.com/macos/2024/05/30/CVE-2024-34331.html) nor [2025](https://jhftss.github.io/Parallels-0-day/).
+- Consider disabling some or all Apple Intelligence [Features](https://support.apple.com/guide/mac-help/mchlb2e44f94/mac) and check the privacy [report](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
 
 </br>
 
@@ -105,6 +111,7 @@ Ideal for users who value **privacy**, **security**, and **performance**.
  - With the [Terminal](https://github.com/beerisgood/macOS_Hardening/blob/main/Hardened%20Runtime%20Check), you can also **check** the [Hardened Runtime](https://developer.apple.com/documentation/security/hardened_runtime).
 - Thunderbolt 4 cables enforce **DMA protection** [using](https://www.intel.com/content/www/us/en/content-details/753497/security-brief-thunderbolt-4.html) Directed I/O (Intel VT-d) technology that provides IO virtualization (**often referred** to as IO Memory Management Unit or IOMMU).
 - If Bluetooth accessories like a keyboard or mouse are used, **stay** with official Apple ones as their firmware will automatically be updated by macOS, and Apple's SoCs focus on **minimizing attack surface** by relegating security functions to dedicated hardware with limited functionality.
+- [Wipe](https://support.apple.com/102664) your Mac before you sell/ switch to another device
 
 </br>
 
@@ -120,10 +127,8 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 - Apple Platform Security [Overview](https://support.apple.com/guide/security/) - [PDF](https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf)
 - Apple Security Research [Blog & Security Bounty](https://security.apple.com)
 - Apple Safety [certifications](https://support.apple.com/guide/certifications/apc353b1b736/web)
-- Safari provides [many](https://webkit.org/blog/category/privacy/) privacy features like [Tracking & Fingerprint Prevention](https://webkit.org/tracking-prevention/), Link Tracking Protection, [Privacy Report](https://support.apple.com/guide/safari/ibrw35004465/mac), [locked](https://support.apple.com/guide/safari/ibrw1069/mac) isolated and [ephemeral](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/1410529-ephemeral) Private Browsing tabs and [more](https://support.apple.com/guide/safari/welcome/mac) and is also the only browser which is secure [against](https://github.com/moonD4rk/HackBrowserData?tab=readme-ov-file#macos) data extraction & decryption
+- Safari provides [many](https://webkit.org/blog/category/privacy/) privacy features like [Tracking & Fingerprint Prevention](https://webkit.org/tracking-prevention/), Link Tracking Protection, [Privacy Report](https://support.apple.com/guide/safari/ibrw35004465/mac) and [more](https://support.apple.com/guide/safari/welcome/mac) and is also the only browser which is secure [against](https://github.com/moonD4rk/HackBrowserData?tab=readme-ov-file#macos) data extraction & decryption
 - macOS has [Hardened Runtime](https://developer.apple.com/documentation/security/hardened_runtime) for user space code. This is not required for App Store apps, and not all apps enable this.
-- M1 Macs have [Kernel Integrity Protection](https://support.apple.com/guide/security/secb7ea06b49/web) (KIP) for kernel code
-- M1 Macs use an [improved implementation of ARM's Pointer Authentication Codes](https://developer.apple.com/documentation/security/preparing_your_app_to_work_with_pointer_authentication) (PAC), ensuring backward and forward-edge protection
 - Apple requires that all applications are [sandboxed](https://developer.apple.com/documentation/security/app_sandbox) _only from the App Store_.
 - Some [resources](https://github.com/houjingyi233/macOS-iOS-system-security) about macOS/iOS system security
 - CIS (Center for Internet Security, Inc.) [Security Benchmarks](https://www.cisecurity.org/benchmark/apple_os/)
