@@ -42,10 +42,13 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 </br>
 
 ## ⚙️ System Settings
-- [Enable](https://support.apple.com/guide/mac-help/mh11785/mac)  **FileVault** (Full Disk Encryption) and backup the recovery key. You can [check](https://discussions.apple.com/thread/254809188?answerId=260077837022&sortBy=rank#260077837022) for an recovery key and [verify](https://discussions.apple.com/thread/254289127?answerId=258038445022&sortBy=rank#258038445022) if your saved key is valid.
+- Check with the **"csrutil status"** command in a command line - even without admin rights, your [*SIP*](https://support.apple.com/102149) (System Integrity Protection) status.
+- [Enable](https://support.apple.com/guide/mac-help/mh11785/mac)  **FileVault** (Full Disk Encryption) and backup the recovery key. You can [check](https://discussions.apple.com/thread/254809188?answerId=260077837022&sortBy=rank#260077837022) for a recovery key and [verify](https://discussions.apple.com/thread/254289127?answerId=258038445022&sortBy=rank#258038445022) if your saved key is valid.
+  </br>*Info:* the Encryption status can also be checked with the "**fdesetup status**" command in a command line - even without admin rights.
   - (Encrypted) [disk images](https://support.apple.com/guide/disk-utility/dskutl11888/mac#dsku7bb3d28c) can be created for **sensitive files**. The integrity of these images can be [verified](https://support.apple.com/guide/disk-utility/dskutl15186/22.6/mac/) with [checksums](https://support.apple.com/guide/disk-utility/dskutl1019/22.6/mac). 
   - Also [encrypt](https://support.apple.com/guide/mac-help/mh40593/) external media.
-- Set **Gatekeeper** to "App Store" for maximum security.
+- Set [**Gatekeeper**](https://support.apple.com/guide/mac-help/mh40596/mac) to "App Store" for maximum security.
+  </br>*Info:* Gatekeeper status can be checked with the "**spctl --status**" command in a command line - even without admin rights. 
 - Require a **password immediately** after sleep or screen saver begins.
 - Enable [Two-factor authentication](https://support.apple.com/102660) for your Apple-ID and use **FIDO** [security keys](https://support.apple.com/HT213154) for it.
 - Enable [Advanced Data Protection](https://support.apple.com/HT202303#advanced) for **iCloud**.
@@ -55,10 +58,14 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 - (Macbooks only) [control](https://support.apple.com/guide/deployment/depf8a4cb051/web) **accessory** security.
 - Make sure **you have** [Full Firmware Security](https://support.apple.com/guide/mac-help/change-security-settings-startup-disk-a-mac-mchl768f7291/mac) and [System Integrity Protection](https://developer.apple.com/library/archive/documentation/Security/Conceptual/System_Integrity_Protection_Guide/ConfiguringSystemIntegrityProtection/ConfiguringSystemIntegrityProtection.html) enabled.
 
+</br>
+
 ### 🧑‍🤝‍🧑 Users & Groups
+- For most security, [create](https://support.apple.com/guide/mac-help/mchl3e281fc9/mac) a standard account and [use it](https://support.apple.com/guide/mac-help/aside/glosfe7775c6) for your daily work.
 - Disable **automatic login**.
 - Disable the **Guest user** account.
 - - If multiple people use your Mac, [limit](https://support.apple.com/guide/mac-help/flvlt003/mac) the number of users with **administrator privileges** and set up a user account for each person, so that one person can’t modify the files needed by another.
+  - You can also disable the list of existing accounts in **Settings - Lock Screen**.
 
 </br>
 
@@ -103,7 +110,8 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 
 ## 📋 General Tips
 
--   Regularly audit installed **apps and permissions**.
+-   Regularly audit installed **apps and permissions** - specially [Login Items & Extensions](https://support.apple.com/guide/mac-help/mtusr003/mac) under general.
+  </br>*Info:* with the "**tccutil reset All**" command in a command line - with admin rights, all permissions for all apps can be reset.
 -   Where [PassKeys](https://support.apple.com/HT213305) isn't supported, use strong, unique passwords and enable  **2FA** everywhere. This is easily **manageable** with internal [Passwords program](https://support.apple.com/guide/passwords/mchl901b1b95/mac).
 -   Periodically review  **Privacy Settings**.
 - With **Activity Monitor** you can find Apps lacking the Sandbox and/ or Code injection Protection.
