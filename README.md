@@ -47,7 +47,7 @@ Ideal for users who value **privacy**, **security**, and **performance**.
   </br>*Info:* the Encryption status can also be checked with the "**fdesetup status**" command in a command line - even without admin rights.
   - (Encrypted) [disk images](https://support.apple.com/guide/disk-utility/dskutl11888/mac#dsku7bb3d28c) can be created for **sensitive files**. The integrity of these images can be [verified](https://support.apple.com/guide/disk-utility/dskutl15186/22.6/mac/) with [checksums](https://support.apple.com/guide/disk-utility/dskutl1019/22.6/mac). 
   - Also [encrypt](https://support.apple.com/guide/mac-help/mh40593/) external media.
-- Set [**Gatekeeper**](https://support.apple.com/guide/mac-help/mh40596/mac) to "App Store" for maximum security.
+- If your workflow works with AppStore-only Apps set [**Gatekeeper**](https://support.apple.com/guide/mac-help/mh40596/mac) to "App Store" for maximum security.
   </br>*Info:* Gatekeeper status can be checked with the "**spctl --status**" command in a command line - even without admin rights. 
 - Require a **password immediately** after sleep or screen saver begins.
 - Enable [Two-factor authentication](https://support.apple.com/102660) for your Apple-ID and use **FIDO** [security keys](https://support.apple.com/HT213154) for it.
@@ -57,6 +57,7 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 - [Password protect](https://support.apple.com/guide/mac-help/require-a-password-after-waking-your-mac-mchlp2270/11.0/mac) your [screen saver](https://support.apple.com/guide/mac-help/use-a-screen-saver-mchl4b68853d/mac) and use a **low time** for locking and logout.
 - (Macbooks only) [control](https://support.apple.com/guide/deployment/depf8a4cb051/web) **accessory** security.
 - Make sure **you have** [Full Firmware Security](https://support.apple.com/guide/mac-help/change-security-settings-startup-disk-a-mac-mchl768f7291/mac) and [System Integrity Protection](https://developer.apple.com/library/archive/documentation/Security/Conceptual/System_Integrity_Protection_Guide/ConfiguringSystemIntegrityProtection/ConfiguringSystemIntegrityProtection.html) enabled.
+- (optional) You maybe want to configure [Analytics & Improvements](https://support.apple.com/guide/mac-help/mh27990/mac)
 
 </br>
 
@@ -65,6 +66,7 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 - Disable **automatic login**.
 - Disable the **Guest user** account.
 - - If multiple people use your Mac, [limit](https://support.apple.com/guide/mac-help/flvlt003/mac) the number of users with **administrator privileges** and set up a user account for each person, so that one person can’t modify the files needed by another.
+  - Check the allowed notifications at the lock screen under **Settings - Notifications**.
   - You can also disable the list of existing accounts in **Settings - Lock Screen**.
 
 </br>
@@ -111,7 +113,6 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 ## 📋 General Tips
 
 -   Regularly audit installed **apps and permissions** - specially [Login Items & Extensions](https://support.apple.com/guide/mac-help/mtusr003/mac) under general.
-  </br>*Info:* with the "**tccutil reset All**" command in a command line - with admin rights, all permissions for all apps can be reset.
 -   Where [PassKeys](https://support.apple.com/HT213305) isn't supported, use strong, unique passwords and enable  **2FA** everywhere. This is easily **manageable** with internal [Passwords program](https://support.apple.com/guide/passwords/mchl901b1b95/mac).
 -   Periodically review  **Privacy Settings**.
 - With **Activity Monitor** you can find Apps lacking the Sandbox and/ or Code injection Protection.
@@ -166,7 +167,7 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 - Apple's [theft prevention system](https://support.apple.com/102541)
 - [Runtime protection](https://developer.apple.com/news/?id=saqachfa) in macOS Sequoia
 - CVE-2023-42929: Why do we [need](https://jhftss.github.io/CVE-2023-42929-Why-Do-We-Need-The-App-Container-Protection/) the App Container Protection
-- [SLAP & FLOP](https://predictors.fail) speculative execution attack
+- [SLAP & FLOP](https://predictors.fail) speculative execution attack (M2+ are affected - M1 not, but M1 miss newer security features)
 - (since Safari 18.4) Cookies Having Independent Partitioned State ([CHIPS](https://webkit.org/blog/16574/webkit-features-in-safari-18-4/#networking))
 - (since Safari 26.0) Safari [Advanced Fingerprinting Protection](https://webkit.org/blog/17333/webkit-features-in-safari-26-0/#privacy)
 - (since Safari 26.0) Integrity-Policy header on script destinations [enforcement](https://webkit.org/blog/17333/webkit-features-in-safari-26-0/#security)
