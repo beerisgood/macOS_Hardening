@@ -167,7 +167,7 @@ Ideal for users who value **privacy**, **security**, and **performance**.
 - Apple's [theft prevention system](https://support.apple.com/102541)
 - [Runtime protection](https://developer.apple.com/news/?id=saqachfa) in macOS Sequoia
 - CVE-2023-42929: Why do we [need](https://jhftss.github.io/CVE-2023-42929-Why-Do-We-Need-The-App-Container-Protection/) the App Container Protection
-- [SLAP & FLOP](https://predictors.fail) speculative execution attack (M2+ are affected - M1 not, but M1 miss newer security features)
+- [SLAP & FLOP](https://predictors.fail) speculative execution attack (M2+ are affected - M1 not, but M1 lacks newer security features)
 - (since Safari 18.4) Cookies Having Independent Partitioned State ([CHIPS](https://webkit.org/blog/16574/webkit-features-in-safari-18-4/#networking))
 - (since Safari 26.0) Safari [Advanced Fingerprinting Protection](https://webkit.org/blog/17333/webkit-features-in-safari-26-0/#privacy)
 - (since Safari 26.0) Integrity-Policy header on script destinations [enforcement](https://webkit.org/blog/17333/webkit-features-in-safari-26-0/#security)
