@@ -92,6 +92,7 @@ Ideal for users who value **privacy**, **security**, and **performance**.
   - Instead of using insecure, privacy-unfriendly (adblocker) browser **extensions**, use the [Reader](https://support.apple.com/guide/safari/sfri32632/mac) mode.
   - [Hide](https://support.apple.com/guide/safari/sfri35610/mac) **IP address** from trackers / *and Websites (if PrivateRelay is activated)*
   - Use [Private Browser Window](https://support.apple.com/guide/safari/ibrw1069/mac) for locked isolated and [ephemeral](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/ephemeral) session.
+  - [Enable](https://support.apple.com/149195) Global Privacy Control [(GPC)](https://www.w3.org/TR/gpc/)
   - (optional) Disable Safari & search engine [suggestions](https://support.apple.com/guide/safari/sfria1042d31/mac)
 
 - Safari **hardening**:
